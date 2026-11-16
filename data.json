@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-09T10:33:22.670Z",
+  "generatedAt": "2026-11-16T10:20:05.863Z",
   "summary": {
-    "totalApps": 573,
-    "shutdownCount": 545,
+    "totalApps": 574,
+    "shutdownCount": 543,
     "freshCount": 0,
     "staleCount": 2,
-    "abandonedCount": 26
+    "abandonedCount": 29
   },
   "apps": [
     {
@@ -674,7 +674,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2016-01-27",
-      "shutdown": "2026-11-04",
+      "shutdown": "2026-11-10",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -3096,8 +3096,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2018-11-22",
-      "shutdown": "2018-11-22",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-abandoned",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -4216,8 +4216,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2021-03-09",
-      "shutdown": "2026-08-06",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-abandoned",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -5308,8 +5308,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2022-11-23",
-      "shutdown": "2022-11-23",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-abandoned",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -7408,7 +7408,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2025-09-11",
-      "shutdown": "2026-10-16",
+      "shutdown": "2026-11-11",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7940,7 +7940,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2026-10-06",
-      "shutdown": "2026-10-06",
+      "shutdown": "2026-11-10",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7982,7 +7982,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2026-10-21",
-      "shutdown": "2026-10-21",
+      "shutdown": "2026-11-13",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -8025,6 +8025,20 @@
       "released": "Android",
       "lastUpdated": "2026-11-05",
       "shutdown": "2026-11-06",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1069",
+      "appName": "MOT Mobile",
+      "platforms": [
+        ""
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-11-10",
+      "shutdown": "2026-11-10",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
