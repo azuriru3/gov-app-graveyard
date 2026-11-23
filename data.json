@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-16T10:20:05.863Z",
+  "generatedAt": "2026-11-23T11:28:11.429Z",
   "summary": {
-    "totalApps": 574,
-    "shutdownCount": 543,
+    "totalApps": 577,
+    "shutdownCount": 544,
     "freshCount": 0,
-    "staleCount": 2,
-    "abandonedCount": 29
+    "staleCount": 3,
+    "abandonedCount": 30
   },
   "apps": [
     {
@@ -3362,7 +3362,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2019-04-05",
-      "shutdown": "2026-11-04",
+      "shutdown": "2026-11-19",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -3460,8 +3460,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2019-06-13",
-      "shutdown": "2024-03-12",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-abandoned",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -4860,7 +4860,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2022-03-30",
-      "shutdown": "2026-09-23",
+      "shutdown": "2026-11-18",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -6358,7 +6358,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2024-07-04",
-      "shutdown": "2024-07-04",
+      "shutdown": "2026-11-19",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7520,8 +7520,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2025-10-17",
-      "shutdown": "2025-12-04",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-stale",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -7709,6 +7709,20 @@
       "itunes": null
     },
     {
+      "appId": "1036",
+      "appName": "MUO",
+      "platforms": [
+        "PLANMalaysia"
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-01-30",
+      "shutdown": "2026-11-17",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
       "appId": "1037",
       "appName": "MyAIMS MBJB",
       "platforms": [
@@ -7772,7 +7786,7 @@
       ],
       "released": "iOS",
       "lastUpdated": "2026-06-10",
-      "shutdown": "2026-10-02",
+      "shutdown": "2026-11-19",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -8039,6 +8053,34 @@
       "released": "Android",
       "lastUpdated": "2026-11-10",
       "shutdown": "2026-11-10",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1070",
+      "appName": "MySPR OCR-VA",
+      "platforms": [
+        ""
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-11-17",
+      "shutdown": "2026-11-17",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1071",
+      "appName": "MySAHAM MITI",
+      "platforms": [
+        ""
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-11-19",
+      "shutdown": "2026-11-19",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
