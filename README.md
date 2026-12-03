@@ -2,26 +2,26 @@
 
 ![Refresh workflow](https://github.com/azuriru3/gov-app-graveyard/actions/workflows/refresh.yml/badge.svg)
 
-Malaysia's official [GAMMA app registry](https://data.gov.my/data-catalogue/government_apps) lists 500+ government mobile apps. This dashboard tracks how many of them are actually still maintained.
+The Malaysian government has a [list of official apps](https://data.gov.my/data-catalogue/government_apps), more than 500 of them. I made a small dashboard to see how many are still being updated.
 
-**[View the live dashboard](https://azuriru3.github.io/gov-app-graveyard/)**
+**[Open the dashboard](https://azuriru3.github.io/gov-app-graveyard/)**
 
-## What this shows
+## What it shows
 
-- What fraction of official apps haven't been updated in 1, 3+ years
-- A "Hall of Shame" of critical (health/disaster/food-safety) apps that are effectively abandoned
-- For iOS apps, an independent cross-check of the registry's self-reported update date against Apple's own App Store record
+- How many apps have not been updated in 1 year, and in 3 years or more
+- A short list of important apps (health, disaster, food safety) that look abandoned
+- For iPhone apps, a check of the update date in the list against what the App Store says
 
 ## How it works
 
-A GitHub Actions workflow refreshes the data weekly: it downloads the official CSV, classifies every app's staleness, cross-checks iOS apps against the iTunes Search API, and redeploys the static dashboard. See [the design spec](docs/superpowers/specs/2026-07-05-gov-app-graveyard-design.md) for full methodology.
+Once a week, GitHub Actions downloads the official CSV, works out which apps look old, checks the iPhone ones with the iTunes Search API, and updates the page. The [design notes](docs/superpowers/specs/2026-07-05-gov-app-graveyard-design.md) explain the details.
 
-Think an app here is mischaracterized? [Open a correction](../../issues/new?template=correction.md). This is independent analysis of public data, not an official statement.
+Think I got an app wrong? [Tell me here](../../issues/new?template=correction.md). This is my own look at public data. It is not an official statement.
 
-## Development
+## Run it yourself
 
 ```bash
-npm test          # run the unit tests
-npm run generate  # fetch fresh data and regenerate data.json
-npm run dev       # serve the dashboard locally at http://localhost:8080
+npm test          # run the tests
+npm run generate  # download fresh data and rebuild data.json
+npm run dev       # open the dashboard at http://localhost:8080
 ```
