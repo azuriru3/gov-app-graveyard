@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T12:19:25.637Z",
+  "generatedAt": "2026-12-14T18:08:21.728Z",
   "summary": {
-    "totalApps": 577,
-    "shutdownCount": 545,
+    "totalApps": 580,
+    "shutdownCount": 547,
     "freshCount": 0,
     "staleCount": 2,
-    "abandonedCount": 30
+    "abandonedCount": 31
   },
   "apps": [
     {
@@ -2144,8 +2144,8 @@
       ],
       "released": "Android",
       "lastUpdated": "2017-06-15",
-      "shutdown": "2019-01-02",
-      "status": "shutdown",
+      "shutdown": null,
+      "status": "active-abandoned",
       "agency": "Unclassified",
       "isCritical": false,
       "itunes": null
@@ -3362,7 +3362,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2019-04-05",
-      "shutdown": "2026-11-19",
+      "shutdown": "2026-12-09",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -5490,7 +5490,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2023-03-02",
-      "shutdown": "2023-03-02",
+      "shutdown": "2026-12-08",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7534,7 +7534,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2025-10-23",
-      "shutdown": "2026-07-13",
+      "shutdown": "2026-12-10",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7731,6 +7731,20 @@
       "released": "Android",
       "lastUpdated": "2026-02-09",
       "shutdown": "2026-03-18",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1038",
+      "appName": "MARDI DSF",
+      "platforms": [
+        "MARDI"
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-02-10",
+      "shutdown": "2026-12-08",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -7996,7 +8010,7 @@
       ],
       "released": "Android",
       "lastUpdated": "2026-10-21",
-      "shutdown": "2026-12-04",
+      "shutdown": "2026-12-08",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
@@ -8081,6 +8095,34 @@
       "released": "Android",
       "lastUpdated": "2026-11-19",
       "shutdown": "2026-11-19",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1072",
+      "appName": "eFasiliti MBIP",
+      "platforms": [
+        ""
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-12-08",
+      "shutdown": "2026-12-08",
+      "status": "shutdown",
+      "agency": "Unclassified",
+      "isCritical": false,
+      "itunes": null
+    },
+    {
+      "appId": "1074",
+      "appName": "ECO-9",
+      "platforms": [
+        ""
+      ],
+      "released": "Android",
+      "lastUpdated": "2026-12-14",
+      "shutdown": "2026-12-14",
       "status": "shutdown",
       "agency": "Unclassified",
       "isCritical": false,
